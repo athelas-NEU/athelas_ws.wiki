@@ -1,0 +1,1 @@
+This page describes how to start the entire system and then shut it down, from plugging everything in to safely turning off all subsystems.
