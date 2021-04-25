@@ -1,6 +1,6 @@
 This page consists of a list of the submodules or other repos.
 
-* TODO: add pose_estimation repo link
-* TODO: add biosensor arduino repo link
-* TODO: add arm ik control code
-* TODO: add web gui repo link
+* [Pose Estimation submodule](https://github.com/athelas-NEU/pose_estimation)
+* [TODO: add biosensor arduino repo link](https://github.com/athelas-NEU)
+* [PhantomX Arm Control Code](https://github.com/athelas-NEU/IK-Arm) (upload and run on the arm's ArbotiX/Arduino microcontroller)
+* [JS Web GUI](https://github.com/athelas-NEU/web_dashboard) (upload and run on the Jetson Nano)
