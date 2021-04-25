@@ -26,3 +26,16 @@ cd athelas_ws
 catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3
 source devel/setup.bash
 ```
+
+# Web Dashboard
+Install dependencies
+```
+sudo apt-get install ros-melodic-rosbridge-suite ros-melodic-web-video-server nginx
+```
+
+Clone repo
+```
+git clone https://github.com/athelas-NEU/web_dashboard.git
+```
+
+Follow [setup instructions](https://github.com/athelas-NEU/web_dashboard#setup)
