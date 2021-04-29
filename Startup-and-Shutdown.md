@@ -8,7 +8,7 @@ The end effector of the arm has data and power cords that need to be connected t
     - The ThinkLink has an extra output port for a speaker if desired
 2. The wire box has 2 exposed micro-usb ports for seperate Arduinos. These ports should be connected to the Jetson USB ports.
 3. The ArbotiX of the PhantomX arm also has a USB data connection that connects to the Jetson Nano via USB
-4. The Pulse Ox runs off a the Arduino Mega which will use the usb port to connect to the Jetson Nano.
+4. The [Pulse Oximeter](Pulse-Oximeter) runs off a the Arduino Mega which will use the usb port to connect to the Jetson Nano.
     - The wiring and code parameters will be covered in the a separate section. LABEL PULSE OX SECTION
 
 # Starting the system from the Jetson Nano
