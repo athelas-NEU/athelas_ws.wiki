@@ -1,7 +1,7 @@
-This page describes how to develop code for the Athelas system (at least the code that runs on the Jetson)
+This page describes how to develop code for the Athelas system (at least the code that runs on the Jetson).
 
 # Flash SD Card
-Follow the [Getting Started Guide](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) to flash SD card and boot device. Install JetPack version 4.3.
+Follow the [Getting Started Guide](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) to flash SD card and boot the Jetson Nano. Install JetPack version 4.3.
 
 # Install trt_pose
 
