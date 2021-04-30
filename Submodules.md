@@ -4,3 +4,4 @@ This page consists of a list of the submodules or other repos.
 * [TODO: add biosensor arduino repo link](https://github.com/athelas-NEU)
 * [PhantomX Arm Control Code](https://github.com/athelas-NEU/IK-Arm) (upload and run on the arm's ArbotiX/Arduino microcontroller)
 * [JS Web GUI](https://github.com/athelas-NEU/web_dashboard) (upload and run on the Jetson Nano)
+* [Pulse Oximiter](PulseOxThermo)
