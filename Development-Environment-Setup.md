@@ -1,4 +1,4 @@
-This page describes how to develop code for the Athelas system (at least the code that runs on the Jetson).
+This page describes how the Jetson Nano was set up for developing code for the Athelas system (at least the code that runs on the Jetson). Once the Jetson is setup, you can power it up and log onto it to run the system or update the code.
 
 # Flash SD Card
 Follow the [Getting Started Guide](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit) to flash SD card and boot the Jetson Nano. Install JetPack version 4.3.
