@@ -12,8 +12,11 @@ The end effector of the arm has data and power cords that need to be connected t
     - The wiring and code parameters of this sensor are covered in the Pulse Ox section specifically.
 
 # Starting the system from the Jetson Nano
-Currently, to start the system you must be on the Jetson or ssh into the Jetson via the _"athelas"_ or _"root"_ user.
-
-TODO: continue....
+Currently, to start the system you must be on the Jetson (or ssh into the Jetson) on the _"athelas"_ or _"root"_ user. Once you are on the system, open a terminal. Change the directory of the terminal so that you are in the athelas workspace and run the launch file:
+```
+roslaunch main_node serial_dev.launch
+```
+This will launch a new roscore.
 
 # Shutting down the system
+Simply press Ctrl+C in the roscore terminal to kill the roscore. If the roscore/program is interrupted or is shutdown unexpectedly, you may need to reboot the Jetson to ensure that the camera and machine learning models are correctly loaded.
