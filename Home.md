@@ -6,6 +6,6 @@ Welcome to the athelas_ws wiki! This is the main ROS Melodic workspace for the A
 2. [Startup and Shutdown](Startup-and-Shutdown)
     - Includes first start up steps, and hardware configuration steps/notes.
     - For specific explanations of any subsystem/sensor, see the specific page dealing with each.
-3. Software [Submodules](Submodules)
+3. Software [Submodules](Submodules-and-Biosensor-Repos)
 
 
